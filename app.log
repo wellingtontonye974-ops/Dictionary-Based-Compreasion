@@ -1,0 +1,300 @@
+2025-08-12 09:12:26,314 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:12:26,324 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS files (
+        file_id INTEGER PRIMARY KEY AUTOINCREMENT,
+        user_i...
+2025-08-12 09:12:26,329 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:12:26,332 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS compression_results (
+        result_id INTEGER PRIMARY KEY AUTOINCREMENT...
+2025-08-12 09:12:26,344 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:12:26,348 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS logs (
+        log_id INTEGER PRIMARY KEY AUTOINCREMENT,
+        user_id ...
+2025-08-12 09:12:26,355 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:12:26,357 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS system_stats (
+        stat_id INTEGER PRIMARY KEY AUTOINCREMENT,
+       ...
+2025-08-12 09:12:26,365 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:12:26,370 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS user_preferences (
+        preference_id INTEGER PRIMARY KEY AUTOINCREMEN...
+2025-08-12 09:12:26,949 - __main__ - INFO - Database schema initialized successfully
+2025-08-12 09:12:27,751 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.12.183:5001
+2025-08-12 09:12:27,786 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-12 09:12:27,918 - werkzeug - INFO -  * Restarting with stat
+2025-08-12 09:12:32,268 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:12:32,271 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS files (
+        file_id INTEGER PRIMARY KEY AUTOINCREMENT,
+        user_i...
+2025-08-12 09:12:32,277 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:12:32,280 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS compression_results (
+        result_id INTEGER PRIMARY KEY AUTOINCREMENT...
+2025-08-12 09:12:32,286 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:12:32,297 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS logs (
+        log_id INTEGER PRIMARY KEY AUTOINCREMENT,
+        user_id ...
+2025-08-12 09:12:32,304 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:12:32,307 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS system_stats (
+        stat_id INTEGER PRIMARY KEY AUTOINCREMENT,
+       ...
+2025-08-12 09:12:32,312 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:12:32,315 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS user_preferences (
+        preference_id INTEGER PRIMARY KEY AUTOINCREMEN...
+2025-08-12 09:12:32,325 - __main__ - INFO - Database schema initialized successfully
+2025-08-12 09:12:32,502 - werkzeug - WARNING -  * Debugger is active!
+2025-08-12 09:12:32,586 - werkzeug - INFO -  * Debugger PIN: 778-785-804
+2025-08-12 09:16:48,454 - werkzeug - INFO -  * Detected change in 'C:\\Users\\U\\Desktop\\multilingual text compression\\app.py', reloading
+2025-08-12 09:16:52,449 - werkzeug - INFO -  * Restarting with stat
+2025-08-12 09:17:05,630 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:17:05,742 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS users (
+        user_id INTEGER PRIMARY KEY AUTOINCREMENT,
+        userna...
+2025-08-12 09:17:05,761 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:17:05,834 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS files (
+        file_id INTEGER PRIMARY KEY AUTOINCREMENT,
+        user_i...
+2025-08-12 09:17:06,069 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:17:06,090 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS compression_results (
+        result_id INTEGER PRIMARY KEY AUTOINCREMENT...
+2025-08-12 09:17:06,285 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:17:06,365 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS logs (
+        log_id INTEGER PRIMARY KEY AUTOINCREMENT,
+        user_id ...
+2025-08-12 09:17:06,447 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:17:06,534 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS system_stats (
+        stat_id INTEGER PRIMARY KEY AUTOINCREMENT,
+       ...
+2025-08-12 09:17:06,606 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:17:06,764 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS user_preferences (
+        preference_id INTEGER PRIMARY KEY AUTOINCREMEN...
+2025-08-12 09:17:06,901 - __main__ - INFO - Database schema initialized successfully
+2025-08-12 09:17:08,072 - werkzeug - WARNING -  * Debugger is active!
+2025-08-12 09:17:08,355 - werkzeug - INFO -  * Debugger PIN: 778-785-804
+2025-08-12 09:22:58,486 - werkzeug - INFO -  * Detected change in 'C:\\Users\\U\\Desktop\\multilingual text compression\\setup.py', reloading
+2025-08-12 09:23:03,827 - werkzeug - INFO -  * Restarting with stat
+2025-08-12 09:23:12,519 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:23:12,525 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS users (
+        user_id INTEGER PRIMARY KEY AUTOINCREMENT,
+        userna...
+2025-08-12 09:23:12,534 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:23:12,543 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS files (
+        file_id INTEGER PRIMARY KEY AUTOINCREMENT,
+        user_i...
+2025-08-12 09:23:12,551 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:23:12,560 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS compression_results (
+        result_id INTEGER PRIMARY KEY AUTOINCREMENT...
+2025-08-12 09:23:12,566 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:23:12,569 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS logs (
+        log_id INTEGER PRIMARY KEY AUTOINCREMENT,
+        user_id ...
+2025-08-12 09:23:12,578 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:23:12,581 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS system_stats (
+        stat_id INTEGER PRIMARY KEY AUTOINCREMENT,
+       ...
+2025-08-12 09:23:12,588 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:23:12,592 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS user_preferences (
+        preference_id INTEGER PRIMARY KEY AUTOINCREMEN...
+2025-08-12 09:23:12,602 - __main__ - INFO - Database schema initialized successfully
+2025-08-12 09:23:12,817 - werkzeug - WARNING -  * Debugger is active!
+2025-08-12 09:23:13,090 - werkzeug - INFO -  * Debugger PIN: 778-785-804
+2025-08-12 09:24:42,958 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:24:42,971 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS users (
+        user_id INTEGER PRIMARY KEY AUTOINCREMENT,
+        userna...
+2025-08-12 09:24:42,981 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:24:42,990 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS files (
+        file_id INTEGER PRIMARY KEY AUTOINCREMENT,
+        user_i...
+2025-08-12 09:24:43,002 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:24:43,008 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS compression_results (
+        result_id INTEGER PRIMARY KEY AUTOINCREMENT...
+2025-08-12 09:24:43,068 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:24:43,084 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS logs (
+        log_id INTEGER PRIMARY KEY AUTOINCREMENT,
+        user_id ...
+2025-08-12 09:24:43,116 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:24:43,163 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS system_stats (
+        stat_id INTEGER PRIMARY KEY AUTOINCREMENT,
+       ...
+2025-08-12 09:24:43,311 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:24:43,393 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS user_preferences (
+        preference_id INTEGER PRIMARY KEY AUTOINCREMEN...
+2025-08-12 09:24:43,412 - __main__ - INFO - Database schema initialized successfully
+2025-08-12 09:24:44,094 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.12.183:5001
+2025-08-12 09:24:44,099 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-12 09:24:44,162 - werkzeug - INFO -  * Restarting with stat
+2025-08-12 09:24:48,659 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:24:48,719 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS users (
+        user_id INTEGER PRIMARY KEY AUTOINCREMENT,
+        userna...
+2025-08-12 09:24:48,766 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:24:48,784 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS files (
+        file_id INTEGER PRIMARY KEY AUTOINCREMENT,
+        user_i...
+2025-08-12 09:24:48,807 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:24:48,873 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS compression_results (
+        result_id INTEGER PRIMARY KEY AUTOINCREMENT...
+2025-08-12 09:24:48,895 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:24:48,928 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS logs (
+        log_id INTEGER PRIMARY KEY AUTOINCREMENT,
+        user_id ...
+2025-08-12 09:24:48,940 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:24:48,948 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS system_stats (
+        stat_id INTEGER PRIMARY KEY AUTOINCREMENT,
+       ...
+2025-08-12 09:24:48,958 - __main__ - WARNING - Statement execution warning: near "INDEX": syntax error
+2025-08-12 09:24:48,964 - __main__ - WARNING - Statement: CREATE TABLE IF NOT EXISTS user_preferences (
+        preference_id INTEGER PRIMARY KEY AUTOINCREMEN...
+2025-08-12 09:24:49,005 - __main__ - INFO - Database schema initialized successfully
+2025-08-12 09:24:49,812 - werkzeug - WARNING -  * Debugger is active!
+2025-08-12 09:24:49,908 - werkzeug - INFO -  * Debugger PIN: 778-785-804
+2025-08-12 09:32:57,769 - werkzeug - INFO -  * Detected change in 'C:\\Users\\U\\Desktop\\multilingual text compression\\app.py', reloading
+2025-08-12 09:33:01,827 - werkzeug - INFO -  * Restarting with stat
+2025-08-12 11:02:57,732 - __main__ - INFO - Database schema initialized successfully
+2025-08-12 11:05:25,287 - __main__ - INFO - Database schema initialized successfully
+2025-08-12 11:05:25,783 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.12.183:5001
+2025-08-12 11:05:25,788 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-12 11:05:25,856 - werkzeug - INFO -  * Restarting with stat
+2025-08-12 11:05:29,128 - __main__ - INFO - Database schema initialized successfully
+2025-08-12 11:05:29,284 - werkzeug - WARNING -  * Debugger is active!
+2025-08-12 11:05:29,369 - werkzeug - INFO -  * Debugger PIN: 778-785-804
+2025-08-12 11:11:57,464 - __main__ - INFO - Database schema initialized successfully
+2025-08-12 11:11:57,821 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.12.183:5001
+2025-08-12 11:11:57,842 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-12 11:11:57,968 - werkzeug - INFO -  * Restarting with stat
+2025-08-12 11:12:01,242 - __main__ - INFO - Database schema initialized successfully
+2025-08-12 11:12:01,411 - werkzeug - WARNING -  * Debugger is active!
+2025-08-12 11:12:01,570 - werkzeug - INFO -  * Debugger PIN: 778-785-804
+2025-08-12 11:18:26,734 - __main__ - INFO - Database schema initialized successfully
+2025-08-12 11:18:27,461 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.12.183:5001
+2025-08-12 11:18:27,467 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-12 11:18:27,551 - werkzeug - INFO -  * Restarting with stat
+2025-08-12 11:18:34,483 - __main__ - INFO - Database schema initialized successfully
+2025-08-12 11:18:34,695 - werkzeug - WARNING -  * Debugger is active!
+2025-08-12 11:18:34,800 - werkzeug - INFO -  * Debugger PIN: 778-785-804
+2025-08-12 11:21:45,590 - werkzeug - INFO - 127.0.0.1 - - [12/Aug/2025 11:21:45] "GET / HTTP/1.1" 200 -
+2025-08-12 11:21:50,656 - werkzeug - INFO - 127.0.0.1 - - [12/Aug/2025 11:21:50] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-12 11:22:09,927 - werkzeug - INFO - 127.0.0.1 - - [12/Aug/2025 11:22:09] "[35m[1mPOST /api/register HTTP/1.1[0m" 201 -
+2025-08-12 11:22:37,151 - werkzeug - INFO - 127.0.0.1 - - [12/Aug/2025 11:22:37] "POST /api/login HTTP/1.1" 200 -
+2025-08-12 11:43:09,599 - werkzeug - INFO - 127.0.0.1 - - [12/Aug/2025 11:43:09] "GET / HTTP/1.1" 200 -
+2025-08-12 11:49:21,865 - werkzeug - INFO - 127.0.0.1 - - [12/Aug/2025 11:49:21] "POST /api/login HTTP/1.1" 200 -
+2025-08-12 11:55:41,179 - werkzeug - INFO - 127.0.0.1 - - [12/Aug/2025 11:55:41] "[36mGET / HTTP/1.1[0m" 304 -
+2025-08-12 13:53:51,291 - werkzeug - INFO - 127.0.0.1 - - [12/Aug/2025 13:53:51] "POST /api/login HTTP/1.1" 200 -
+2025-08-12 18:00:59,185 - __main__ - INFO - Database schema initialized successfully
+2025-08-12 18:01:02,650 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.12.183:5001
+2025-08-12 18:01:02,652 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-12 18:01:02,800 - werkzeug - INFO -  * Restarting with stat
+2025-08-12 18:01:03,526 - __main__ - INFO - Database schema initialized successfully
+2025-08-12 18:01:03,594 - werkzeug - WARNING -  * Debugger is active!
+2025-08-12 18:01:03,606 - werkzeug - INFO -  * Debugger PIN: 985-703-958
+2025-08-12 18:01:20,301 - werkzeug - INFO - 127.0.0.1 - - [12/Aug/2025 18:01:20] "GET / HTTP/1.1" 200 -
+2025-08-12 18:01:22,481 - werkzeug - INFO - 127.0.0.1 - - [12/Aug/2025 18:01:22] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-09 01:34:29,231 - __main__ - INFO - Database schema initialized successfully
+2025-09-09 01:34:32,730 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.90.183:5001
+2025-09-09 01:34:32,730 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-09 01:34:32,836 - werkzeug - INFO -  * Restarting with stat
+2025-09-09 01:34:40,223 - __main__ - INFO - Database schema initialized successfully
+2025-09-09 01:34:40,289 - werkzeug - WARNING -  * Debugger is active!
+2025-09-09 01:34:41,194 - werkzeug - INFO -  * Debugger PIN: 985-703-958
+2025-09-09 01:35:24,063 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 01:35:24] "GET / HTTP/1.1" 200 -
+2025-09-09 01:35:27,588 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 01:35:27] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-09 01:35:41,155 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 01:35:41] "[31m[1mPOST /api/login HTTP/1.1[0m" 401 -
+2025-09-09 01:35:52,391 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 01:35:52] "POST /api/login HTTP/1.1" 200 -
+2025-09-09 01:46:38,574 - werkzeug - INFO - 127.0.0.1 - - [09/Sep/2025 01:46:38] "GET / HTTP/1.1" 200 -
+2025-09-26 16:54:19,870 - __main__ - INFO - Database schema initialized successfully
+2025-09-26 16:54:19,958 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.31.107.34:5000
+2025-09-26 16:54:19,958 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-26 16:54:19,964 - werkzeug - INFO -  * Restarting with stat
+2025-09-26 16:54:20,219 - __main__ - INFO - Database schema initialized successfully
+2025-09-26 16:54:20,241 - werkzeug - WARNING -  * Debugger is active!
+2025-09-26 16:54:20,245 - werkzeug - INFO -  * Debugger PIN: 620-752-901
+2025-09-26 16:54:21,594 - werkzeug - INFO - 172.31.107.34 - - [26/Sep/2025 16:54:21] "GET / HTTP/1.1" 200 -
+2025-09-26 16:54:47,421 - werkzeug - INFO - 127.0.0.1 - - [26/Sep/2025 16:54:47] "GET / HTTP/1.1" 200 -
+2025-09-26 16:54:54,012 - werkzeug - INFO - 127.0.0.1 - - [26/Sep/2025 16:54:54] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-26 16:55:05,795 - werkzeug - INFO - 127.0.0.1 - - [26/Sep/2025 16:55:05] "[36mGET / HTTP/1.1[0m" 304 -
+2025-09-26 16:55:07,520 - werkzeug - INFO - 172.31.107.34 - - [26/Sep/2025 16:55:07] "GET / HTTP/1.1" 200 -
+2025-09-26 16:55:09,488 - werkzeug - INFO - 172.31.107.34 - - [26/Sep/2025 16:55:09] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-26 17:45:41,137 - __main__ - INFO - Database schema initialized successfully
+2025-09-26 17:45:41,183 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.31.86.226:5000
+2025-09-26 17:45:41,183 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-26 17:45:41,187 - werkzeug - INFO -  * Restarting with stat
+2025-09-26 17:45:41,374 - __main__ - INFO - Database schema initialized successfully
+2025-09-26 17:45:41,386 - werkzeug - WARNING -  * Debugger is active!
+2025-09-26 17:45:41,386 - werkzeug - INFO -  * Debugger PIN: 142-972-447
+2025-09-26 17:45:42,896 - werkzeug - INFO - 172.31.86.226 - - [26/Sep/2025 17:45:42] "[36mGET / HTTP/1.1[0m" 304 -
+2025-11-04 17:56:34,803 - __main__ - INFO - Database schema initialized successfully
+2025-11-04 17:56:34,854 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.31.75.34:5000
+2025-11-04 17:56:34,854 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-04 17:56:34,857 - werkzeug - INFO -  * Restarting with stat
+2025-11-04 17:56:35,148 - __main__ - INFO - Database schema initialized successfully
+2025-11-04 17:56:35,170 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 17:56:35,171 - werkzeug - INFO -  * Debugger PIN: 305-529-498
+2025-11-04 17:56:37,724 - werkzeug - INFO - 172.31.75.34 - - [04/Nov/2025 17:56:37] "GET / HTTP/1.1" 200 -
+2025-11-04 18:44:49,634 - __main__ - INFO - Database schema initialized successfully
+2025-11-04 18:44:49,747 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.31.110.66:5000
+2025-11-04 18:44:49,747 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-04 18:44:49,750 - werkzeug - INFO -  * Restarting with stat
+2025-11-04 18:44:49,944 - __main__ - INFO - Database schema initialized successfully
+2025-11-04 18:44:49,959 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 18:44:49,959 - werkzeug - INFO -  * Debugger PIN: 659-055-851
+2025-11-04 18:44:51,753 - werkzeug - INFO - 172.31.110.66 - - [04/Nov/2025 18:44:51] "[36mGET / HTTP/1.1[0m" 304 -
+2025-11-04 19:30:25,546 - __main__ - INFO - Database schema initialized successfully
+2025-11-04 19:30:25,576 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.31.97.98:5000
+2025-11-04 19:30:25,576 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-04 19:30:25,583 - werkzeug - INFO -  * Restarting with stat
+2025-11-04 19:30:25,859 - __main__ - INFO - Database schema initialized successfully
+2025-11-04 19:30:25,886 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 19:30:25,888 - werkzeug - INFO -  * Debugger PIN: 739-169-995
+2025-11-04 19:30:28,866 - werkzeug - INFO - 172.31.97.98 - - [04/Nov/2025 19:30:28] "[36mGET / HTTP/1.1[0m" 304 -
+2025-11-04 19:30:46,803 - werkzeug - INFO - 172.31.97.98 - - [04/Nov/2025 19:30:46] "[36mGET / HTTP/1.1[0m" 304 -
+2025-11-04 19:37:22,684 - werkzeug - INFO - 172.31.97.98 - - [04/Nov/2025 19:37:22] "[36mGET / HTTP/1.1[0m" 304 -
+2025-11-04 22:23:54,725 - __main__ - INFO - Database schema initialized successfully
+2025-11-04 22:23:54,843 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.31.115.34:5000
+2025-11-04 22:23:54,843 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-04 22:23:54,846 - werkzeug - INFO -  * Restarting with stat
+2025-11-04 22:23:55,121 - __main__ - INFO - Database schema initialized successfully
+2025-11-04 22:23:55,151 - werkzeug - WARNING -  * Debugger is active!
+2025-11-04 22:23:55,152 - werkzeug - INFO -  * Debugger PIN: 878-793-918
+2025-11-04 22:23:57,990 - werkzeug - INFO - 172.31.115.34 - - [04/Nov/2025 22:23:57] "[36mGET / HTTP/1.1[0m" 304 -
+2025-11-04 22:31:59,581 - werkzeug - INFO - 172.31.115.34 - - [04/Nov/2025 22:31:59] "GET / HTTP/1.1" 200 -
+2025-11-04 22:32:02,618 - werkzeug - INFO - 172.31.115.34 - - [04/Nov/2025 22:32:02] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-04 22:32:46,629 - werkzeug - INFO - 172.31.115.34 - - [04/Nov/2025 22:32:46] "[36mGET / HTTP/1.1[0m" 304 -
+2025-11-04 22:34:50,390 - werkzeug - INFO - 172.31.115.34 - - [04/Nov/2025 22:34:50] "[36mGET / HTTP/1.1[0m" 304 -
+2025-11-04 22:39:54,581 - werkzeug - INFO - 172.31.115.34 - - [04/Nov/2025 22:39:54] "[36mGET / HTTP/1.1[0m" 304 -
